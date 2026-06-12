@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #030303;
+  color: #f7f7f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  color: #fff;
+  background: #e50914;
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .08;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,.35) 0 1px, transparent 1px),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,.3) 0 1px, transparent 1px);
+  background-size: 28px 28px, 34px 34px;
+  z-index: 1;
+}
+
+.section-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.red-text {
+  color: #e50914;
+}
+
+.green-cta {
+  background: linear-gradient(135deg, #18c964, #0f9f4b);
+  box-shadow: 0 0 34px rgba(24, 201, 100, 0.24);
+}
+
+.card-border {
+  border: 1px solid rgba(229, 9, 20, 0.22);
+}
+
+.dashboard-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.input-field {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid #d9d9df;
+  background: #ffffff;
+  color: #111;
+  padding: 14px 16px;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 4px rgba(229, 9, 20, .12);
+}
+
+@media (max-width: 768px) {
+  .section-container {
+    width: min(100% - 28px, 1180px);
+  }
+}
